@@ -1,0 +1,2 @@
+# Install in a SEPARATE virtual environment: vLLM pins its own torch and transformers.
+vllm==0.35.0

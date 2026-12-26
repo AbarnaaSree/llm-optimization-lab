@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv*/
+.env
+.pytest_cache/
+*.db
+*.safetensors
+*.bin
+*.gguf
+.cache/
+results/raw/
+.claude/
+.taste-skill/
+backend/results/raw/

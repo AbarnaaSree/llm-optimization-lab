@@ -1,0 +1,5 @@
+# Transformers experiments (Colab). Keep Colab's preinstalled CUDA build of torch.
+transformers==5.24.1
+accelerate==1.16.0
+bitsandbytes==0.50.2
+# flash-attn is installed only on compute capability 8.0+ GPUs.
